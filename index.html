@@ -3,36 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Titre de la page</title>
-    <!-- Autres balises meta, liens CSS, etc. -->
+    <title>Mon CV - Développeur Web</title>
+    <!-- Lien vers le fichier CSS dans le même dossier -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Contenu visible de la page -->
     <header>
-        <h1>Mon Site Web</h1>
-        <nav>
-            <ul>
-                <li><a href="#">Accueil</a></li>
-                <li><a href="#">À propos</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="container">
+            <h1>Jean Dupont</h1>
+            <p class="sous-titre">Développeur Web Full Stack</p>
+        </div>
     </header>
     
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#experience">Expérience</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
     <main>
-        <section>
-            <h2>Section principale</h2>
-            <p>Contenu de la section...</p>
-        </section>
-        
-        <article>
-            <h3>Article</h3>
-            <p>Contenu de l'article...</p>
-        </article>
+        <div class="container">
+            <section id="apropos">
+                <h2>À propos</h2>
+                <div class="content">
+                    <p>Développeur web passionné avec 5 ans d'expérience dans la création d'applications web modernes et responsives. Spécialisé en JavaScript, React et Node.js.</p>
+                </div>
+            </section>
+            
+            <section id="competences">
+                <h2>Compétences</h2>
+                <div class="content">
+                    <div class="competence-groupe">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                            <li>React, Vue.js, Angular</li>
+                            <li>Responsive Design, Bootstrap</li>
+                        </ul>
+                    </div>
+                    <div class="competence-groupe">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Node.js, Express</li>
+                            <li>PHP, Laravel</li>
+                            <li>Bases de données SQL et NoSQL</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="experience">
+                <h2>Expérience professionnelle</h2>
+                <div class="content">
+                    <div class="experience-item">
+                        <h3>Développeur Full Stack - Tech Solutions</h3>
+                        <p class="date">2020 - Présent</p>
+                        <p>Développement et maintenance d'applications web pour divers clients. Mise en place de nouvelles fonctionnalités et optimisation des performances.</p>
+                    </div>
+                    <div class="experience-item">
+                        <h3>Développeur Frontend - Web Agency</h3>
+                        <p class="date">2018 - 2020</p>
+                        <p>Création d'interfaces utilisateur responsives et accessibles. Collaboration avec les designers pour transformer des maquettes en code fonctionnel.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="formation">
+                <h2>Formation</h2>
+                <div class="content">
+                    <div class="formation-item">
+                        <h3>Master en Informatique</h3>
+                        <p class="date">Université de Paris, 2018</p>
+                    </div>
+                    <div class="formation-item">
+                        <h3>Licence en Développement Web</h3>
+                        <p class="date">Cotonou le 09 novembre 202</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="contact">
+                <h2>Contact</h2>
+                <div class="content">
+                    <p>Email: naimiamir661@gmail.com</p>
+                    <p>Téléphone: +229 68 73 80 60</p>
+                </div>
+            </section>
+        </div>
     </main>
     
     <footer>
-        <p>&copy; 2024 Mon Site Web</p>
+        <div class="container">
+            <p>&copy; 2024 Jean Dupont - Tous droits réservés</p>
+        </div>
     </footer>
 </body>
 </html>
